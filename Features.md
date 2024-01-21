@@ -51,7 +51,7 @@ enable-colorful-theme
 
 Alternatively, we can use `alt` + `windows/super` + `c` to enable it.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/colorful-daku.png" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/colorful-theme.png" width="500px" alt="colorful preview"></a>
 > **Note**: Wallpaper can be changed
 </div>
 
@@ -66,7 +66,7 @@ enable-light-theme
 
 Alternatively, we can use `alt` + `windows/super` + `l` to enable it.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/light-daku.png" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/light-theme.png" width="500px" alt="colorful preview"></a>
 > **Note**: Wallpaper can be changed 
 </div>
 
@@ -81,7 +81,7 @@ enable-dark-theme
 
 Alternatively, we can use `alt` + `windows/super` + `d` to enable it.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/dark-daku.png" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/dark-theme.png" width="500px" alt="colorful preview"></a>
 > **Note**: Wallpaper can be changed 
 </div>
 
