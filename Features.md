@@ -51,7 +51,7 @@ enable-colorful-theme
 
 Alternatively, we can use `alt` + `windows/super` + `c` to enable it.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/themes/colorful-daku.png" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/colorful-daku.png" width="500px" alt="colorful preview"></a>
 > **Note**: Wallpaper can be changed
 </div>
 
@@ -66,7 +66,7 @@ enable-light-theme
 
 Alternatively, we can use `alt` + `windows/super` + `l` to enable it.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/themes/light-daku.png" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/light-daku.png" width="500px" alt="colorful preview"></a>
 > **Note**: Wallpaper can be changed 
 </div>
 
@@ -81,7 +81,7 @@ enable-dark-theme
 
 Alternatively, we can use `alt` + `windows/super` + `d` to enable it.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/themes/dark-daku.png" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/img/dark-daku.png" width="500px" alt="colorful preview"></a>
 > **Note**: Wallpaper can be changed 
 </div>
 
@@ -92,7 +92,7 @@ Alternatively, we can use `alt` + `windows/super` + `d` to enable it.
 
 Colors can be changed dynamically.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/animations/change-colors.gif" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/gifs/change-colors.gif" width="500px" alt="colorful preview"></a>
 
 <b>Animated Wallpapers</b>
 
@@ -102,7 +102,7 @@ We can use videos as wallpapers with the following.
 video-wallpaper --start <video-path>
 ```
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/animations/video-wallpaper.gif" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/gifs/video-wallpaper.gif" width="500px" alt="colorful preview"></a>
 
 We can stop a video wallpaper with the following.
 
@@ -140,7 +140,7 @@ Colorful bars:
 default-polybar karafuru
 ```
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/animations/default-polybar.gif" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/gifs/default-polybar.gif" width="500px" alt="colorful preview"></a>
 
 <b>Change Polybar Location</b>
 
@@ -158,27 +158,23 @@ move-polybar --top
 
 <b>Dynamic Resolution</b>
 
-If you're in a virtual machine you don't have to worry about the resolution because it is restarted automatically.
-
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/animations/resolution-resize.gif" width="500px" alt="colorful preview"></a>
+If you're in a virtual machine you don't have to worry about the resolution because auto resizes the screen resolution upon changes.
 
 <b>Bar To Clipboard</b>
 
 The content of the bar can be copied to the clipboard by clicking on the left mouse button.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/animations/copy.gif" width="500px" alt="colorful preview"></a>
-
 <b>Change Corners</b>
 
 We can change the corners of the windows and bars with `alt` + `windows/super` + `b` to square or rounded
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/animations/change-corners.gif" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/gifs/change-corners.gif" width="500px" alt="colorful preview"></a>
 
 <b>Change Wallpapers</b>
 
 We can change the wallpapers with `alt` + `windows/super` + `w`.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/animations/change-wallpaper.gif" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/gifs/change-wallpaper.gif" width="500px" alt="colorful preview"></a>
 
 It's recommended to download at least five (5) wallpapers in the `/home/$USER/Pictures/Wallpapers/` directory.
 
@@ -186,7 +182,7 @@ It's recommended to download at least five (5) wallpapers in the `/home/$USER/Pi
 
 We can select the wallpapers with `alt` + `windows/super` + `e` and activate it with `ctrl+x` and then apply it with `w`.
 
-<img src="https://raw.githubusercontent.com/pwnlog/Daku/main/.github/assets/animations/wallpaper-selector.gif" width="500px" alt="colorful preview"></a>
+<img src="https://raw.githubusercontent.com/pwnlog/Minima/main/.github/assets/gifs/wallpaper-selector.gif" width="500px" alt="colorful preview"></a>
 
 # ZShell Functions
 

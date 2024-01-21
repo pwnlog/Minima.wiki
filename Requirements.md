@@ -4,7 +4,7 @@ Minimum system requirements:
 
 | Hardware      | Details                        |
 |---------------|--------------------------------|
-| Storage       | 20 GB                          |
+| Storage       | 15 GB                          |
 | CPU           | 2 CPU Cores                    |   
 | Memory        | 2 GB                           |
 | Display       | 1920x1080 (optional)           |
